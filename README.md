@@ -1,3 +1,20 @@
+### READ:
+ALL THE TOOLS WILL BE DOWNLOADED AND INSTALLED ON: ~/.ncrox/hack/
+
+***TO SEE YOUR TOOL, USE:***
+
+```
+cd ~/.ncrox/hack/
+```
+and after:
+```
+cd <tool>
+```
+for example
+```
+cd ~/.ncrox/hack/moonscan
+```
+
 # ncroxhack
 A Hacker REPO to Ncrox
 
